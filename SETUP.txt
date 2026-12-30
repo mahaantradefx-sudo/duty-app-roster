@@ -1,0 +1,29 @@
+DUTY APP - FULL SETUP (version 20261018-2600)
+
+FILES (ellaam ithula irukku):
+  1. app.html              - main app
+  2. index.html            - launcher
+  3. package.json          - APK dependencies
+  4. capacitor.config.json - APK config (dot-la irukkanum)
+  5. xlsx.full.min.js      - Excel library (illaa na Excel varaadhu)
+
+STEP 1: Repo create
+  - GitHub -> New repository
+  - Name: duty-app-mt   (exact-aa, app.html update URL idhu thaan)
+  - Public -> Create repository
+
+STEP 2: Files upload
+  - Add file -> Upload files
+  - 5 files-um select pannunga (zip-la irundhu extract)
+  - Commit changes
+
+STEP 3: Phone-la install / update
+  - App-la "Update app" -> OK
+  - Version 20261018-2600 varanum
+
+STEP 4: Check
+  - Reports tab -> Person report -> name illa number type pannunga
+  - Date row-la "Same naal la (vera)" column-la vera yaar duty-la irundhaanga nu theriyum
+  - Excel, PDF export work aaguma paarunga
+
+NOTE: Repo peyar maathina, app.html-la "duty-app-mt" nu irukkura edathaiyum maathanum (2 edam).
