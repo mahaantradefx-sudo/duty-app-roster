@@ -8,9 +8,10 @@
     if(st&&m&&m[1]>BV){
       if(tryV===m[1]&&ok!==m[1]){localStorage.removeItem('dd_app');location.replace('app.html');return}
       localStorage.setItem('dd_try',m[1]);
-      document.open();document.write(st);document.close();
+      document.open();document.write(st);document.close();fixVp();
     }else go();
   }catch(e){go()}
+  function fixVp(){var v=document.querySelector('meta[name="viewport"]');if(!v)return;v.setAttribute('content','width=device-width,initial-scale=1');setTimeout(function(){v.setAttribute('content','width=device-width, initial-scale=1, viewport-fit=cover');try{window.dispatchEvent(new Event('resize'))}catch(e){}},60)}
   function go(){
     fetch('app.html').then(function(r){if(r.ok)location.replace('app.html');else bad('app.html kidaikkala (HTTP '+r.status+')')}).catch(function(e){location.replace('app.html')});
   }
