@@ -4,7 +4,7 @@
 <title>MT Group TSP 6th BN Mdu - Duty Deployment</title>
 <script>
 window.onerror=function(m,src,l){try{alert('App error: '+m+' (line '+l+'). Screenshot anuppunga.')}catch(x){}return false};
-var APP_VER=2610183800;
+var APP_VER=2610183900;
 (function(){try{
   var o=localStorage.getItem('duty_ota');
   if(o&&!window.__ota){
@@ -216,6 +216,10 @@ td input{font-size:10.5px}
 html,body{max-width:100%;overflow-x:hidden}
 body{zoom:.82}
 .sheet{max-width:100%;overflow:auto}
+.row,#vo .vw,#vo .vrow,#p1 .row{flex-wrap:wrap!important}
+#vo label,#vo .vw label,.hd label{white-space:normal!important;max-width:100%}
+#vo,#vo .vw,.hd .row{max-width:100%;min-width:0}
+#vo input[type=checkbox]{flex:0 0 auto}
 section,#p1,#p2,.hd,.hero,.hr1,.hr2,.hr3,.hr4,.vo2,.vw,.clrday{max-width:100%;min-width:0;box-sizing:border-box}
 .hero{overflow:hidden}.chips{max-width:100%}.chips span{font-size:9.5px;padding:2px 8px;white-space:normal}
 input[type=date],#cdt,#idt{max-width:100%;min-width:0;width:auto}
@@ -1295,7 +1299,7 @@ async function exportPdf(){
   await saveFile(fname('pdf'),doc.output('arraybuffer'));
 }
 /* ---------- palette ---------- */
-var APPV='20261018-3800',UPDATE_URL='https://raw.githubusercontent.com/mahaantradefx-sudo/duty-app-roster/main/app.html';
+var APPV='20261018-3900',UPDATE_URL='https://raw.githubusercontent.com/mahaantradefx-sudo/duty-app-roster/main/app.html';
 function reloadApp(){if(isNative())location.href=new URL('index.html',location.href).href;else location.reload()}
 async function updateApp(){
   if(!isNative()){alert('Idhu APK app-la mattum velai seiyum. Web link-la eppavume latest dhaan.');return}
