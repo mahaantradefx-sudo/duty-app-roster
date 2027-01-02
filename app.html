@@ -3,7 +3,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MT Group TSP 6th BN Mdu - Duty Deployment</title>
 <script>
-var APP_VER=2610183000;
+window.onerror=function(m,src,l){try{alert('App error: '+m+' (line '+l+'). Screenshot anuppunga.')}catch(x){}return false};
+var APP_VER=2610183700;
 (function(){try{
   var o=localStorage.getItem('duty_ota');
   if(o&&!window.__ota){
@@ -190,7 +191,7 @@ td input{font-size:var(--fs,12px)}
 .hd .hr4 .vb.on{background:linear-gradient(135deg,#0f2a4a,#14506b);color:#fff;border-color:transparent}
 .hd .hr4 .vb.on .sw{background:#fbbf24}.hd .hr4 .vb.on .sw:after{left:16px}
 .hd .hr4 .vb:active{transform:translateY(1px)}
-.clrday{display:flex;gap:8px;align-items:center;width:100%;margin-top:6px;padding-top:8px;border-top:1px dashed var(--bd);flex-wrap:wrap}.clrday b{font-size:12px}.clrday input{font:inherit;padding:6px 8px;border:1px solid var(--bd);border-radius:9px;background:var(--card);color:var(--tx)}.g2.dz{background:#dc2626;color:#fff;border-color:#dc2626}.hdq{font-weight:800;color:#facc15;background:#0f2a4a;border-radius:4px;padding:0 3px;font-size:9px;letter-spacing:.2px;white-space:nowrap}#hl{font-size:11px;line-height:1.7}#hl .hdq{font-size:10px}body.short th .hdq{font-size:7.5px;padding:0 2px}td.wk6{box-shadow:inset 0 0 0 2px #dc2626!important}td.wk6 input{color:#dc2626!important;font-weight:700}td.wf{background-color:rgba(124,58,237,.22)!important}td.wf input{color:#6d28d9!important;font-weight:800}.rt tr.hrf td{color:var(--rd);font-weight:700}@media (max-width:480px){
+.clrday{display:flex;gap:8px;align-items:center;width:100%;margin-top:6px;padding-top:8px;border-top:1px dashed var(--bd);flex-wrap:wrap}.clrday b{font-size:12px}.clrday input{font:inherit;padding:6px 8px;border:1px solid var(--bd);border-radius:9px;background:var(--card);color:var(--tx)}.g2.dz{background:#dc2626;color:#fff;border-color:#dc2626}.hdq{font-weight:800;color:#facc15;background:#0f2a4a;border-radius:4px;padding:0 3px;font-size:9px;letter-spacing:.2px;white-space:nowrap}#hl{font-size:11px;line-height:1.7}#hl .hdq{font-size:10px}body.short th .hdq{font-size:7.5px;padding:0 2px}td.wk6{box-shadow:inset 0 0 0 2px #dc2626!important}td.wk6 input{color:#dc2626!important;font-weight:700}td.wf{background-color:rgba(124,58,237,.22)!important}td.wf input{color:#6d28d9!important;font-weight:800}.rt tr.hrf td{color:var(--rd);font-weight:700}body.noinfo .infoTx{display:none!important}@media (max-width:480px){
 body{font-size:13px}
 .htitle .t1{font-size:12.5px!important;letter-spacing:.2px}
 .htitle .t2{font-size:9px!important;letter-spacing:2px;padding:2px 6px 2px 8px}
@@ -234,7 +235,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;width:100%}
   <div id="hres"></div>
   <div id="ovbox" style="display:none"><div class="card"><h2>Monthly overview - <span id="ovM"></span></h2><div id="ovc"></div></div></div>
   <div id="rsbox" style="display:none"><div class="card"><h2>Roster - Hide / Chart-la serkka / Add</h2><div class="row" style="margin:0 0 8px"><input id="npn" placeholder="Puthu aal peyar (PC-4555 Raja Kumar)" style="flex:1;min-width:0"><button class="g2" onclick="addPerson()">Add</button></div><div id="rost"></div></div></div>
-  <div class="vo2" id="vo" style="display:none"><div class="vw"><label style="display:flex;gap:6px;align-items:center;width:100%;margin-bottom:4px"><input type="checkbox" id="woauto" onchange="S.woAuto=this.checked;save()"> <span>Week off auto (16 Evening + 17 Morning). OFF pannina neenga type panna cell mattum.</span></label><label style="display:flex;gap:6px;align-items:center;width:100%;margin-bottom:4px"><input type="checkbox" id="moauto" onchange="S.moAuto=this.checked;save()"> <span>Coy duty / Course / Mt duty / Others: type panna antha naal Morning + Evening rendulayum varum. Month full venum-na ON pannunga (default OFF).</span></label><span>Col</span><button class="g2" onclick="sz('cw',-8)">-</button><button class="g2" onclick="sz('cw',8)">+</button>
+  <div class="vo2" id="vo" style="display:none"><div class="vw"><label style="display:flex;gap:6px;align-items:center;width:100%;margin-bottom:4px"><input type="checkbox" id="noinf" onchange="togInfo(this.checked)"> Photo/Text update-la info text hide pannu</label><label style="display:flex;gap:6px;align-items:center;width:100%;margin-bottom:4px"><input type="checkbox" id="woauto" onchange="S.woAuto=this.checked;save()"> <span>Week off auto (16 Evening + 17 Morning). OFF pannina neenga type panna cell mattum.</span></label><label style="display:flex;gap:6px;align-items:center;width:100%;margin-bottom:4px"><input type="checkbox" id="moauto" onchange="S.moAuto=this.checked;save()"> <span>Coy duty / Course / Mt duty / Others: type panna antha naal Morning + Evening rendulayum varum. Month full venum-na ON pannunga (default OFF).</span></label><span>Col</span><button class="g2" onclick="sz('cw',-8)">-</button><button class="g2" onclick="sz('cw',8)">+</button>
   <span>Name</span><button class="g2" onclick="sz('nw',-15)">-</button><button class="g2" onclick="sz('nw',15)">+</button>
   <span>Row</span><button class="g2" onclick="sz('rh0',-4)">-</button><button class="g2" onclick="sz('rh0',4)">+</button>
   <button class="g2" id="updb" onclick="updateApp()">Update app</button>
@@ -261,16 +262,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;width:100%}
 
 <div class="ov" id="imp"><div class="md">
   <h2>Update duty</h2>
-  <div style="color:var(--mu);font-size:12px">Duty text paste pannunga, illa photo select pannunga. Text/photo-la irukkura date-ku, number paathu andha person-ku duty update aagum.</div>
+  <div class="infoTx" style="color:var(--mu);font-size:12px">Duty text paste pannunga, illa photo select pannunga. Text/photo-la irukkura date-ku, number paathu andha person-ku duty update aagum.</div>
   <textarea id="itx" oninput="rdLater()" placeholder="Gate-2 Guard&#10;Date: 03:10:2026&#10;01) Pc:-4389&#10;02) Pc:-4575&#10;03) Pc:-4857&#10;04) Pc:-4301&#10;Waiting&#10;Pc 4398"></textarea>
   <div class="row"><button class="btn sec" onclick="document.getElementById('ifile').click()">Photo</button><div style="flex:1.3"><div class="hint" style="margin:0 0 2px">Date (auto)</div><input type="date" id="idt" style="width:100%"></div><div><div class="hint" style="margin:0 0 2px">Duty half</div><select id="ihalf" onchange="AUTOG=false;SHIFTSET=true" style="width:100%;font:inherit;padding:6px;border-radius:9px;border:1px solid var(--bd);background:var(--card);color:var(--tx)"><option value="1">Evening duty</option><option value="0">Morning duty</option><option value="g">Ground (parade)</option></select></div></div>
   <input type="file" id="ifile" accept="image/*" hidden onchange="photo(this)">
   <label class="hint" style="display:flex;gap:6px;align-items:flex-start;margin:6px 0"><input type="checkbox" id="iexcl" onchange="S.excl=this.checked;save()"> <span>Same sentry (S1-S4) vera aal-ku pottaa, mudhal aal-oda duty remove aagum. (Default: OFF - pazhaiya data ethum delete aagaadhu)</span></label>
   <input type="file" id="cfile" accept=".txt,text/plain" hidden onchange="chatFile(this)">
   <div class="row" style="margin-top:0"><button class="btn sec" onclick="document.getElementById('cfile').click()">WhatsApp chat file (.txt)</button></div>
-  <div class="hint" style="margin:0 0 4px">WhatsApp group > 3 dots > More > Export chat > Without media. Andha .txt file-a inga select pannunga. Guard, Waiting, Week off, Parade messages ellaam oruthadave update aagum.</div>
+  <div class="infoTx hint" style="margin:0 0 4px">WhatsApp group > 3 dots > More > Export chat > Without media. Andha .txt file-a inga select pannunga. Guard, Waiting, Week off, Parade messages ellaam oruthadave update aagum.</div>
   <div class="row"><button class="btn sec" onclick="copyTx()">Copy text</button></div>
-  <div class="hint" style="margin:6px 0 2px">Photo padikka Gemini API key (aistudio.google.com-la free-ah edukkalaam). Idhu indha phone-la mattum save aagum.</div>
+  <div class="infoTx hint" style="margin:6px 0 2px">Photo padikka Gemini API key (aistudio.google.com-la free-ah edukkalaam). Idhu indha phone-la mattum save aagum.</div>
   <input id="gkey" type="password" placeholder="Gemini API key paste pannunga" onchange="gkSave(this.value)" style="width:100%;box-sizing:border-box">
   <div id="gkst" class="hint"></div>
   <div id="ist" class="hint"></div>
@@ -706,10 +707,10 @@ function save(){try{localStorage.setItem('duty1',JSON.stringify(S))}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function fd(d){var p=d.split('-');return p[2]+'/'+p[1]}
 function wd(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short'})}catch(e){return ''}}
-var HOL={'2026-01-01':"New Year's Day",'2026-01-15':'Pongal','2026-01-16':'Thiruvalluvar Day','2026-01-17':'Uzhavar Thirunal','2026-01-26':'Republic Day','2026-02-01':'Thai Poosam','2026-03-19':"Telugu New Year's Day",'2026-03-21':'Ramzan (Id-ul-Fitr)','2026-03-31':'Mahaveer Jayanthi','2026-04-03':'Good Friday','2026-04-14':"Tamil New Year / Ambedkar Birthday",'2026-05-01':'May Day','2026-05-28':'Bakrid (Id-ul-Azha)','2026-06-26':'Muharram','2026-08-15':'Independence Day','2026-08-26':'Milad-un-Nabi','2026-09-04':'Krishna Jayanthi','2026-09-14':'Vinayakar Chathurthi','2026-10-02':'Gandhi Jayanthi','2026-10-19':'Ayutha Pooja','2026-10-20':'Vijaya Dasami','2026-11-08':'Deepavali','2026-12-25':'Christmas'};
+var HOL={'2026-01-01':"New Year's Day",'2026-01-15':'Pongal','2026-01-16':'Thiruvalluvar Day','2026-01-17':'Uzhavar Thirunal','2026-01-26':'Republic Day','2026-02-01':'Thai Poosam','2026-03-19':"Telugu New Year's Day",'2026-03-21':'Ramzan (Id-ul-Fitr)','2026-03-31':'Mahaveer Jayanthi','2026-04-03':'Good Friday','2026-04-14':"Tamil New Year / Ambedkar Birthday",'2026-05-01':'May Day','2026-05-28':'Bakrid (Id-ul-Azha)','2026-06-26':'Muharram','2026-08-15':'Independence Day','2026-08-26':'Milad-un-Nabi','2026-09-04':'Krishna Jayanthi','2026-09-14':'Vinayakar Chathurthi','2026-10-02':'Gandhi Jayanthi','2026-10-19':'Ayutha Pooja','2026-10-20':'Vijaya Dasami','2026-11-08':'Deepavali','2026-12-25':'Christmas','2027-01-01':"New Year's Day",'2027-01-15':'Pongal','2027-01-16':'Thiruvalluvar Day','2027-01-17':'Uzhavar Thirunal','2027-01-22':'Thai Poosam','2027-03-10':'Ramzan (Id-ul-Fitr)','2027-05-17':'Bakrid (Id-ul-Azha)','2027-06-15':'Muharram','2027-08-25':'Krishna Jayanthi','2027-09-04':'Vinayakar Chathurthi','2027-10-09':'Vijaya Dasami','2027-10-28':'Deepavali','2027-01-26':'Republic Day','2027-04-14':"Tamil New Year / Ambedkar Birthday",'2027-05-01':'May Day','2027-08-15':'Independence Day / Milad-un-Nabi','2027-10-02':'Gandhi Jayanthi','2027-12-25':'Christmas'};
 function isHD(d){var g=0;try{g=new Date(d+'T00:00:00').getDay()}catch(e){}return g===0||!!HOL[d]}
 function hdTxt(d){return HOL[d]||(isHD(d)?'Sunday':'')}
-function hdLegend(){var a=[];S.dates.forEach(function(d){if(HOL[d])a.push('<b>'+d.slice(8)+'</b> '+esc(HOL[d])+' ('+wd(d)+')')});var e=document.getElementById('hl');if(e)e.innerHTML='<span class="hdq">Holi</span> Tamil Nadu Govt holiday / Sunday'+(a.length?' &middot; '+a.join(' &middot; '):'')}
+function hdLegend(){var a=[];S.dates.forEach(function(d){if(HOL[d])a.push('<b>'+d.slice(8)+'</b> '+esc(HOL[d])+' <i>(Govt holiday, '+wd(d)+')</i>')});var e=document.getElementById('hl');if(e)e.innerHTML='<span class="hdq">Holi</span> Tamil Nadu Govt holiday / Sunday'+(a.length?' &middot; '+a.join(' &middot; '):'')}
 function gc(d){return S.cols[d]||'#dbe6ff'}
 function rgb(h){return[parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}
 function fc(h){var a=rgb(h);return (a[0]*299+a[1]*587+a[2]*114)/1000>150?'#111':'#fff'}
@@ -971,7 +972,7 @@ function draw(){
   var th=document.getElementById('today');if(th&&th.id)document.querySelector('.sheet').scrollLeft=Math.max(0,th.offsetLeft-230);
 }
 function buildDl(){document.getElementById('dl').innerHTML=(S.short?SH:CAN).map(function(z){return '<option value="'+z+'">'}).join('')}
-function applyVars(){var wa=document.getElementById('woauto');if(wa)wa.checked=S.woAuto!==false;var ma=document.getElementById('moauto');if(ma)ma.checked=S.moAuto===true;var r=document.documentElement.style;r.setProperty('--cw',(S.short?40:(S.cw||60))+'px');r.setProperty('--fs',(S.short?11:12)+'px');r.setProperty('--nw',(S.nw||124)+'px');document.body.classList.toggle('short',!!S.short);document.getElementById('shb').classList.toggle('on',!!S.short)}
+function applyVars(){applyInfoFlag();var wa=document.getElementById('woauto');if(wa)wa.checked=S.woAuto!==false;var ma=document.getElementById('moauto');if(ma)ma.checked=S.moAuto===true;var r=document.documentElement.style;r.setProperty('--cw',(S.short?40:(S.cw||60))+'px');r.setProperty('--fs',(S.short?11:12)+'px');r.setProperty('--nw',(S.nw||124)+'px');document.body.classList.toggle('short',!!S.short);document.getElementById('shb').classList.toggle('on',!!S.short)}
 var OTA_URL='https://raw.githubusercontent.com/mahaantradefx-sudo/duty-app-roster/main/index.html';
 async function updateApp(){
   try{
@@ -1011,6 +1012,8 @@ function undoClear(){var t='';try{t=localStorage.getItem('dd_undo')||''}catch(e)
 function togOV(){var b=document.getElementById('ovbox'),on=b.style.display==='none';b.style.display=on?'':'none';if(on){document.getElementById('ovM').textContent=mlabel();document.getElementById('ovc').innerHTML=ovHTML()}}
 function togRS(){var b=document.getElementById('rsbox'),on=b.style.display==='none';b.style.display=on?'':'none';if(on)renderRoster()}
 function togEX(){var e=document.getElementById('exm');e.style.display=e.style.display==='none'?'':'none'}
+function applyInfoFlag(){var c=document.getElementById('noinf');if(c)c.checked=!!S.noInfo;document.body.classList.toggle('noinfo',!!S.noInfo)}
+function togInfo(v){S.noInfo=!!v;save();applyInfoFlag()}
 function togVO(){var e=document.getElementById('vo');e.style.display=e.style.display==='none'?'':'none';var cd=document.getElementById('cdt');if(cd&&!cd.value)cd.value=S.dates.indexOf(TD)>-1?TD:S.dates[0];var ub=document.getElementById('undob');if(ub){var hu=false;try{hu=!!localStorage.getItem('dd_undo')}catch(x){}ub.style.display=hu?'':'none'}document.getElementById('woauto').checked=S.woAuto!==false;document.getElementById('moauto').checked=S.moAuto===true}
 function tab(n){document.getElementById('hr4').style.display=n===1?'':'none';if(n!==1)document.getElementById('vo').style.display='none';showPal(false);document.getElementById('p1').style.display=n===1?'':'none';document.getElementById('p2').style.display=n===2?'':'none';document.getElementById('t1').classList.toggle('on',n===1);document.getElementById('t2').classList.toggle('on',n===2)}
 var T=document.getElementById('tbl'),RZ=null;
@@ -1130,7 +1133,7 @@ var GMODELS=['gemini-flash-latest','gemini-2.5-flash','gemini-2.0-flash'];
 function gkGet(){try{return localStorage.getItem('dd_gk')||''}catch(e){return ''}}
 function gkSave(v){v=(v||'').trim();try{if(v)localStorage.setItem('dd_gk',v);else localStorage.removeItem('dd_gk')}catch(e){}var el=document.getElementById('gkst');if(el)el.textContent=v?'Gemini key save aachu. Ini photo Gemini-la padikkum.':'Key remove aachu.'}
 async function shrinkImg(f){
-  try{var bm=await createImageBitmap(f),mx=1800,sc=Math.min(1,mx/Math.max(bm.width,bm.height)),c=document.createElement('canvas');c.width=Math.round(bm.width*sc);c.height=Math.round(bm.height*sc);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.88).split(',')[1]}
+  try{var bm=await createImageBitmap(f),mx=1200,sc=Math.min(1,mx/Math.max(bm.width,bm.height)),c=document.createElement('canvas');c.width=Math.round(bm.width*sc);c.height=Math.round(bm.height*sc);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8).split(',')[1]}
   catch(e){return await new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(',')[1])};r.onerror=function(){rej(new Error('photo read aagala'))};r.readAsDataURL(f)})}
 }
 async function geminiRead(f,signal){
@@ -1290,7 +1293,7 @@ async function exportPdf(){
   await saveFile(fname('pdf'),doc.output('arraybuffer'));
 }
 /* ---------- palette ---------- */
-var APPV='20261018-3000',UPDATE_URL='https://raw.githubusercontent.com/mahaantradefx-sudo/duty-app-roster/main/app.html';
+var APPV='20261018-3700',UPDATE_URL='https://raw.githubusercontent.com/mahaantradefx-sudo/duty-app-roster/main/app.html';
 function reloadApp(){if(isNative())location.href=new URL('index.html',location.href).href;else location.reload()}
 async function updateApp(){
   if(!isNative()){alert('Idhu APK app-la mattum velai seiyum. Web link-la eppavume latest dhaan.');return}
